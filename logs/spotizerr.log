@@ -1,0 +1,366 @@
+2025-12-01 14:25:21 [INFO] Logging system initialized
+2025-12-01 14:25:21 [INFO] Logging system fully initialized (lifespan startup). Effective log level: INFO
+2025-12-01 14:25:21 [INFO] Configuration version 3.3.1 detected. Proceeding.
+2025-12-01 14:25:21 [INFO] Migration validation completed (3.3.0 gate)
+2025-12-01 14:25:21 [INFO] Database migrations executed (if needed) early in startup.
+2025-12-01 14:25:21 [INFO] Testing Redis connection to redis:6379...
+2025-12-01 14:25:21 [INFO] Redis connection successful
+2025-12-01 14:25:21 [INFO] CeleryManager initialized. Download concurrency set to: 3 | Utility concurrency: 1
+2025-12-01 14:25:21 [INFO] Starting Celery Download Worker with command: /usr/bin/python3 -m celery -A routes.utils.celery_tasks worker --loglevel=INFO -Q downloads -c 3 --hostname=worker_dlw@%h --pool=prefork
+2025-12-01 14:25:21 [INFO] Celery Download Worker (PID: 12) started with concurrency 3.
+2025-12-01 14:25:21 [INFO] Starting Celery Utility Worker with command: /usr/bin/python3 -m celery -A routes.utils.celery_tasks worker --loglevel=INFO -Q utility_tasks,default -c 1 --hostname=worker_utw@%h --pool=prefork
+2025-12-01 14:25:21 [INFO] Celery Utility Worker (PID: 15) started with concurrency 1.
+2025-12-01 14:25:21 [INFO] CeleryManager: Config monitor thread active, monitoring configuration changes...
+2025-12-01 14:25:21 [INFO] CeleryManager: Config monitor thread started.
+2025-12-01 14:25:21 [INFO] Celery workers started successfully
+2025-12-01 14:25:21 [INFO] Playlists database initialized/updated successfully at data/watch/playlists.db
+2025-12-01 14:25:21 [INFO] Artists database initialized/updated successfully at data/watch/artists.db
+2025-12-01 14:25:21 [INFO] Successfully updated all existing tables schema in playlists database
+2025-12-01 14:25:21 [INFO] Watch Manager: Successfully updated all existing tables schema
+2025-12-01 14:25:21 [INFO] Watch Scheduler: Thread started.
+2025-12-01 14:25:21 [INFO] Watch Manager: Background scheduler started (includes playlists and artists).
+2025-12-01 14:25:21 [INFO] Watch Manager initialized and registered for shutdown.
+2025-12-01 14:25:21 [INFO] Application startup complete.
+2025-12-01 14:25:21 [INFO] Watch Scheduler: Watch feature is disabled in config. Skipping checks.
+2025-12-01 14:25:21 [INFO] Uvicorn running on http://0.0.0.0:7171 (Press CTRL+C to quit)
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: /python/celery/platforms.py:811: SecurityWarning: An entry for the specified gid or egid was not found.
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: We're assuming this is a potential security issue.
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: warnings.warn(SecurityWarning(ASSUMING_ROOT))
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: /python/celery/platforms.py:841: SecurityWarning: You're running the worker with superuser privileges: this is
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: absolutely not recommended!
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: Please specify a different user using the --uid option.
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: User information: uid=1000 euid=1000 gid=1000 egid=1000
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDERR]: warnings.warn(SecurityWarning(ROOT_DISCOURAGED.format(
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: /python/celery/platforms.py:811: SecurityWarning: An entry for the specified gid or egid was not found.
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: We're assuming this is a potential security issue.
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: warnings.warn(SecurityWarning(ASSUMING_ROOT))
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: /python/celery/platforms.py:841: SecurityWarning: You're running the worker with superuser privileges: this is
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: absolutely not recommended!
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: Please specify a different user using the --uid option.
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: User information: uid=1000 euid=1000 gid=1000 egid=1000
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDERR]: warnings.warn(SecurityWarning(ROOT_DISCOURAGED.format(
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: -------------- worker_dlw@9c31fe9e5cf5 v5.5.3 (immunity)
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: --- ***** -----
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: -- ******* ---- Linux-6.17.7-200.fc42.x86_64-x86_64-with-glibc2.36 2025-12-01 14:25:22
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - *** --- * ---
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - ** ---------- [config]
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - ** ---------- .> app:         routes.utils.celery_tasks:0x7fdf4b944ad0
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - ** ---------- .> transport:   redis://:**@redis:6379/0
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - ** ---------- .> results:     redis://:**@redis:6379/0
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: - *** --- * --- .> concurrency: 3 (prefork)
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: -- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: --- ***** -----
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: -------------- [queues]
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: .> downloads        exchange=downloads(direct) key=downloads
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: [tasks]
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . cleanup_stale_errors
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . delayed_delete_task_data
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . download_album
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . download_playlist
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . download_track
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: . trigger_sse_update_task
+2025-12-01 14:25:22 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: -------------- worker_utw@9c31fe9e5cf5 v5.5.3 (immunity)
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: --- ***** -----
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: -- ******* ---- Linux-6.17.7-200.fc42.x86_64-x86_64-with-glibc2.36 2025-12-01 14:25:22
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - *** --- * ---
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - ** ---------- [config]
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - ** ---------- .> app:         routes.utils.celery_tasks:0x7f6e64e05b10
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - ** ---------- .> transport:   redis://:**@redis:6379/0
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - ** ---------- .> results:     redis://:**@redis:6379/0
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: - *** --- * --- .> concurrency: 1 (prefork)
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: -- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: --- ***** -----
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: -------------- [queues]
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: .> default          exchange=default(direct) key=default
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: .> utility_tasks    exchange=utility_tasks(direct) key=utility_tasks
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: [tasks]
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . cleanup_stale_errors
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . delayed_delete_task_data
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . download_album
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . download_playlist
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . download_track
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: . trigger_sse_update_task
+2025-12-01 14:25:22 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 14:25:44 [WARNING] Invalid HTTP request received.
+2025-12-01 14:25:44 [WARNING] Invalid HTTP request received.
+2025-12-01 14:25:59 [INFO] Search requested: query='engenheiros', type=track, limit=50, main_account_name=None
+2025-12-01 14:25:59 [WARNING] Global Spotify API credentials in data/creds/search.json are incomplete.
+2025-12-01 14:25:59 [ERROR] Error in search: {'error': 'Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.', 'traceback': 'Traceback (most recent call last):\n  File "/app/routes/core/search.py", line 37, in handle_search\n    result = search(\n             ^^^^^^^\n  File "/app/routes/utils/search.py", line 73, in search\n    client = _get_spotify_client()\n             ^^^^^^^^^^^^^^^^^^^^^\n  File "/app/routes/utils/search.py", line 31, in _get_spotify_client\n    raise ValueError(\nValueError: Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.\n'}
+2025-12-01 14:26:12 [WARNING] Invalid HTTP request received.
+2025-12-01 14:26:12 [WARNING] Invalid HTTP request received.
+2025-12-01 14:26:15 [INFO] Search requested: query='gal', type=track, limit=50, main_account_name=None
+2025-12-01 14:26:15 [WARNING] Global Spotify API credentials in data/creds/search.json are incomplete.
+2025-12-01 14:26:15 [ERROR] Error in search: {'error': 'Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.', 'traceback': 'Traceback (most recent call last):\n  File "/app/routes/core/search.py", line 37, in handle_search\n    result = search(\n             ^^^^^^^\n  File "/app/routes/utils/search.py", line 73, in search\n    client = _get_spotify_client()\n             ^^^^^^^^^^^^^^^^^^^^^\n  File "/app/routes/utils/search.py", line 31, in _get_spotify_client\n    raise ValueError(\nValueError: Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.\n'}
+2025-12-01 14:26:29 [INFO] Search requested: query='ga;', type=track, limit=50, main_account_name=None
+2025-12-01 14:26:29 [WARNING] Global Spotify API credentials in data/creds/search.json are incomplete.
+2025-12-01 14:26:29 [ERROR] Error in search: {'error': 'Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.', 'traceback': 'Traceback (most recent call last):\n  File "/app/routes/core/search.py", line 37, in handle_search\n    result = search(\n             ^^^^^^^\n  File "/app/routes/utils/search.py", line 73, in search\n    client = _get_spotify_client()\n             ^^^^^^^^^^^^^^^^^^^^^\n  File "/app/routes/utils/search.py", line 31, in _get_spotify_client\n    raise ValueError(\nValueError: Global Spotify API client_id or client_secret not configured in ./data/creds/search.json.\n'}
+2025-12-01 14:29:17 [WARNING] Global Spotify API credentials in data/creds/search.json are incomplete.
+2025-12-01 14:29:41 [INFO] Global Spotify API credentials saved to data/creds/search.json
+2025-12-01 14:32:50 [INFO] Created new session! device_id: 44d871a3f6c5aeb7d651fdd46de31981363e534f, ap: ap-gae2.spotify.com:443
+2025-12-01 14:32:52 [INFO] Connection successfully!
+2025-12-01 14:32:52 [INFO] Session.Receiver started
+2025-12-01 14:32:53 [INFO] Skipping 02
+2025-12-01 14:32:53 [INFO] Received license_version: 0
+2025-12-01 14:32:53 [INFO] Received country_code: BR
+2025-12-01 14:32:53 [INFO] Skipping 1f
+2025-12-01 14:32:53 [INFO] Skipping 69
+2025-12-01 14:32:53 [INFO] Skipping unknown command cmd: 0x75, payload: b'\x00\x00\x01'
+2025-12-01 14:32:53 [INFO] Login5 authentication successful, got access token
+2025-12-01 14:32:53 [INFO] Authenticated as jciogh!
+2025-12-01 14:32:53 [INFO] Spotify credentials for MySpot validated successfully (attempt 1).
+2025-12-01 14:32:53 [INFO] Credential 'MySpot' for spotify created successfully.
+2025-12-01 14:32:54 [INFO] Main configuration saved to data/config/main.json
+2025-12-01 14:38:40 [INFO] Created new session! device_id: 35b8005b97a783231d9304e2bbc777dbf1ece9f7, ap: ap-gue1.spotify.com:4070
+2025-12-01 14:38:41 [INFO] Connection successfully!
+2025-12-01 14:38:41 [INFO] Session.Receiver started
+2025-12-01 14:38:42 [INFO] Skipping 02
+2025-12-01 14:38:42 [INFO] Received license_version: 0
+2025-12-01 14:38:42 [INFO] Received country_code: BR
+2025-12-01 14:38:42 [INFO] Skipping 1f
+2025-12-01 14:38:42 [INFO] Skipping 69
+2025-12-01 14:38:42 [INFO] Authenticated as jciogh!
+2025-12-01 14:38:42 [INFO] Spotify credentials for spot validated successfully (attempt 1).
+2025-12-01 14:38:42 [INFO] Credential 'spot' for spotify created successfully.
+2025-12-01 14:38:42 [INFO] Skipping unknown command cmd: 0x75, payload: b'\x00\x00\x01'
+2025-12-01 14:44:32 [INFO] Search requested: query='gal', type=track, limit=50, main_account_name=None
+2025-12-01 14:44:32 [INFO] Spotify client initialized/reinitialized for search
+2025-12-01 14:44:32 [WARNING] Couldn't decode JSON from cache at: .cache
+2025-12-01 14:44:34 [INFO] Search completed successfully for query: 'gal'
+2025-12-01 14:44:42 [INFO] Created new session! device_id: bf3fcbb1f0679d9a895a09f89bb0e7c53bea7290, ap: ap-gae2.spotify.com:443
+2025-12-01 14:44:43 [INFO] Connection successfully!
+2025-12-01 14:44:44 [INFO] Session.Receiver started
+2025-12-01 14:44:44 [INFO] Skipping 02
+2025-12-01 14:44:44 [INFO] Received license_version: 0
+2025-12-01 14:44:44 [INFO] Received country_code: BR
+2025-12-01 14:44:44 [INFO] Skipping 1f
+2025-12-01 14:44:44 [INFO] Skipping 69
+2025-12-01 14:44:44 [INFO] Authenticated as jciogh!
+2025-12-01 14:44:45 [INFO] Skipping unknown command cmd: 0x75, payload: b'\x00\x00\x01'
+2025-12-01 14:48:38 [INFO] Shutting down
+2025-12-01 14:48:38 [INFO] Waiting for connections to close. (CTRL+C to force quit)
+2025-12-01 14:48:38 [ERROR] SSE Redis Subscriber: Fatal error: Connection closed by server.
+Traceback (most recent call last):
+  File "/app/routes/system/progress.py", line 179, in redis_subscriber_thread
+    for message in pubsub.listen():
+  File "/python/redis/client.py", line 998, in listen
+    response = self.handle_message(self.parse_response(block=True))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 837, in parse_response
+    response = self._execute(conn, try_read)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 813, in _execute
+    return conn.retry.call_with_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/retry.py", line 49, in call_with_retry
+    fail(error)
+  File "/python/redis/client.py", line 815, in <lambda>
+    lambda error: self._disconnect_raise_connect(conn, error),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 802, in _disconnect_raise_connect
+    raise error
+  File "/python/redis/retry.py", line 46, in call_with_retry
+    return do()
+           ^^^^
+  File "/python/redis/client.py", line 814, in <lambda>
+    lambda: command(*args, **kwargs),
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 835, in try_read
+    return conn.read_response(disconnect_on_error=False, push_request=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/connection.py", line 512, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/resp2.py", line 15, in read_response
+    result = self._read_response(disable_decoding=disable_decoding)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/resp2.py", line 25, in _read_response
+    raw = self._buffer.readline()
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/socket.py", line 115, in readline
+    self._read_from_socket()
+  File "/python/redis/_parsers/socket.py", line 68, in _read_from_socket
+    raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+redis.exceptions.ConnectionError: Connection closed by server.
+2025-12-01 15:29:46 [INFO] Logging system initialized
+2025-12-01 15:29:46 [INFO] Logging system fully initialized (lifespan startup). Effective log level: INFO
+2025-12-01 15:29:46 [INFO] Configuration version 3.3.1 detected. Proceeding.
+2025-12-01 15:29:46 [INFO] Migration validation completed (3.3.0 gate)
+2025-12-01 15:29:46 [INFO] Database migrations executed (if needed) early in startup.
+2025-12-01 15:29:46 [INFO] Testing Redis connection to redis:6379...
+2025-12-01 15:29:46 [INFO] Redis connection successful
+2025-12-01 15:29:46 [INFO] CeleryManager initialized. Download concurrency set to: 3 | Utility concurrency: 1
+2025-12-01 15:29:46 [INFO] Starting Celery Download Worker with command: /usr/bin/python3 -m celery -A routes.utils.celery_tasks worker --loglevel=INFO -Q downloads -c 3 --hostname=worker_dlw@%h --pool=prefork
+2025-12-01 15:29:46 [INFO] Celery Download Worker (PID: 13) started with concurrency 3.
+2025-12-01 15:29:46 [INFO] Starting Celery Utility Worker with command: /usr/bin/python3 -m celery -A routes.utils.celery_tasks worker --loglevel=INFO -Q utility_tasks,default -c 1 --hostname=worker_utw@%h --pool=prefork
+2025-12-01 15:29:46 [INFO] Celery Utility Worker (PID: 16) started with concurrency 1.
+2025-12-01 15:29:46 [INFO] CeleryManager: Config monitor thread active, monitoring configuration changes...
+2025-12-01 15:29:46 [INFO] CeleryManager: Config monitor thread started.
+2025-12-01 15:29:46 [INFO] Celery workers started successfully
+2025-12-01 15:29:46 [INFO] Playlists database initialized/updated successfully at data/watch/playlists.db
+2025-12-01 15:29:46 [INFO] Artists database initialized/updated successfully at data/watch/artists.db
+2025-12-01 15:29:46 [INFO] Successfully updated all existing tables schema in playlists database
+2025-12-01 15:29:46 [INFO] Watch Manager: Successfully updated all existing tables schema
+2025-12-01 15:29:46 [INFO] Watch Scheduler: Thread started.
+2025-12-01 15:29:46 [INFO] Watch Manager: Background scheduler started (includes playlists and artists).
+2025-12-01 15:29:46 [INFO] Watch Manager initialized and registered for shutdown.
+2025-12-01 15:29:46 [INFO] Application startup complete.
+2025-12-01 15:29:46 [INFO] Uvicorn running on http://0.0.0.0:7171 (Press CTRL+C to quit)
+2025-12-01 15:29:46 [INFO] Watch Scheduler: Watch feature is disabled in config. Skipping checks.
+2025-12-01 15:29:46 [INFO] Search requested: query='gal', type=track, limit=50, main_account_name=None
+2025-12-01 15:29:46 [INFO] Spotify client initialized/reinitialized for search
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: /python/celery/platforms.py:811: SecurityWarning: An entry for the specified gid or egid was not found.
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: We're assuming this is a potential security issue.
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: warnings.warn(SecurityWarning(ASSUMING_ROOT))
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: /python/celery/platforms.py:841: SecurityWarning: You're running the worker with superuser privileges: this is
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: absolutely not recommended!
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: Please specify a different user using the --uid option.
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: User information: uid=1000 euid=1000 gid=1000 egid=1000
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDERR]: warnings.warn(SecurityWarning(ROOT_DISCOURAGED.format(
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: -------------- worker_dlw@9c31fe9e5cf5 v5.5.3 (immunity)
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: --- ***** -----
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: -- ******* ---- Linux-6.17.7-200.fc42.x86_64-x86_64-with-glibc2.36 2025-12-01 15:29:47
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - *** --- * ---
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - ** ---------- [config]
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - ** ---------- .> app:         routes.utils.celery_tasks:0x7f0adb6c9bd0
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - ** ---------- .> transport:   redis://:**@redis:6379/0
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - ** ---------- .> results:     redis://:**@redis:6379/0
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: - *** --- * --- .> concurrency: 3 (prefork)
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: -- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: --- ***** -----
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: -------------- [queues]
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: .> downloads        exchange=downloads(direct) key=downloads
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: [tasks]
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . cleanup_stale_errors
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . delayed_delete_task_data
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . download_album
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . download_playlist
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . download_track
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: . trigger_sse_update_task
+2025-12-01 15:29:47 [INFO] Celery[DW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: /python/celery/platforms.py:811: SecurityWarning: An entry for the specified gid or egid was not found.
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: We're assuming this is a potential security issue.
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: warnings.warn(SecurityWarning(ASSUMING_ROOT))
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: /python/celery/platforms.py:841: SecurityWarning: You're running the worker with superuser privileges: this is
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: absolutely not recommended!
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: Please specify a different user using the --uid option.
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: User information: uid=1000 euid=1000 gid=1000 egid=1000
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDERR]: warnings.warn(SecurityWarning(ROOT_DISCOURAGED.format(
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: -------------- worker_utw@9c31fe9e5cf5 v5.5.3 (immunity)
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: --- ***** -----
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: -- ******* ---- Linux-6.17.7-200.fc42.x86_64-x86_64-with-glibc2.36 2025-12-01 15:29:47
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - *** --- * ---
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - ** ---------- [config]
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - ** ---------- .> app:         routes.utils.celery_tasks:0x7f0411219990
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - ** ---------- .> transport:   redis://:**@redis:6379/0
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - ** ---------- .> results:     redis://:**@redis:6379/0
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: - *** --- * --- .> concurrency: 1 (prefork)
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: -- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: --- ***** -----
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: -------------- [queues]
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: .> default          exchange=default(direct) key=default
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: .> utility_tasks    exchange=utility_tasks(direct) key=utility_tasks
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: [tasks]
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . cleanup_stale_errors
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . delayed_delete_task_data
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . download_album
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . download_playlist
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . download_track
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: . trigger_sse_update_task
+2025-12-01 15:29:47 [INFO] Celery[UW-STDOUT]: 
+2025-12-01 15:29:47 [INFO] Search completed successfully for query: 'gal'
+2025-12-01 15:29:51 [INFO] Created new session! device_id: c4f1d7b2a10d4d3642570e337bccb7b49d8186d5, ap: ap-gae2.spotify.com:443
+2025-12-01 15:29:52 [INFO] Connection successfully!
+2025-12-01 15:29:53 [INFO] Session.Receiver started
+2025-12-01 15:29:53 [INFO] Skipping 02
+2025-12-01 15:29:53 [INFO] Received license_version: 0
+2025-12-01 15:29:53 [INFO] Received country_code: BR
+2025-12-01 15:29:53 [INFO] Skipping 1f
+2025-12-01 15:29:53 [INFO] Skipping 69
+2025-12-01 15:29:53 [CRITICAL] Failed reading packet! 
+2025-12-01 15:29:54 [INFO] Login5 authentication successful, got access token
+2025-12-01 15:29:54 [INFO] Authenticated as jciogh!
+2025-12-01 15:29:55 [INFO] Connection successfully!
+2025-12-01 15:29:55 [INFO] Session.Receiver started
+2025-12-01 15:29:55 [INFO] Skipping 02
+2025-12-01 15:29:55 [INFO] Received license_version: 0
+2025-12-01 15:29:55 [INFO] Re-authenticated as jciogh!
+2025-12-01 15:29:55 [INFO] Received country_code: BR
+2025-12-01 15:29:55 [INFO] Skipping 1f
+2025-12-01 15:29:55 [INFO] Skipping 69
+2025-12-01 15:29:55 [INFO] Added track download task 24ddf331-088e-4dca-b367-a43682dad620 to Celery queue.
+2025-12-01 15:29:56 [INFO] Skipping unknown command cmd: 0x75, payload: b'\x00\x00\x01'
+2025-12-01 15:29:56 [INFO] Celery[DW-STDOUT]: DEBUG: track.py - Service determined from URL: spotify
+2025-12-01 15:29:56 [INFO] Celery[DW-STDOUT]: DEBUG: track.py - Credentials provided: main_account_name='MySpot', fallback_account_name='None'
+2025-12-01 15:29:56 [INFO] Celery[DW-STDOUT]: DEBUG: track.py - Spotify URL, no fallback. Direct download with Spotify account (for blob): MySpot
+2025-12-01 15:30:05 [INFO] Shutting down
+2025-12-01 15:30:05 [INFO] Waiting for connections to close. (CTRL+C to force quit)
+2025-12-01 15:30:05 [ERROR] SSE Redis Subscriber: Fatal error: Connection closed by server.
+Traceback (most recent call last):
+  File "/app/routes/system/progress.py", line 179, in redis_subscriber_thread
+    for message in pubsub.listen():
+  File "/python/redis/client.py", line 998, in listen
+    response = self.handle_message(self.parse_response(block=True))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 837, in parse_response
+    response = self._execute(conn, try_read)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 813, in _execute
+    return conn.retry.call_with_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/retry.py", line 49, in call_with_retry
+    fail(error)
+  File "/python/redis/client.py", line 815, in <lambda>
+    lambda error: self._disconnect_raise_connect(conn, error),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 802, in _disconnect_raise_connect
+    raise error
+  File "/python/redis/retry.py", line 46, in call_with_retry
+    return do()
+           ^^^^
+  File "/python/redis/client.py", line 814, in <lambda>
+    lambda: command(*args, **kwargs),
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/client.py", line 835, in try_read
+    return conn.read_response(disconnect_on_error=False, push_request=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/connection.py", line 512, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/resp2.py", line 15, in read_response
+    result = self._read_response(disable_decoding=disable_decoding)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/resp2.py", line 25, in _read_response
+    raw = self._buffer.readline()
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/python/redis/_parsers/socket.py", line 115, in readline
+    self._read_from_socket()
+  File "/python/redis/_parsers/socket.py", line 68, in _read_from_socket
+    raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+redis.exceptions.ConnectionError: Connection closed by server.
